@@ -3,3 +3,4 @@ Welcome to the Mealtime wiki!
 # Mealtime Design Documents
 
 * [MVP List](https://github.com/lijasontse/Mealtime/wiki/MVP-List)
+* [Mealtime Database Schema](https://github.com/lijasontse/Mealtime/wiki/Schema)
