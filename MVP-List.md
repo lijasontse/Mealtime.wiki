@@ -1,3 +1,3 @@
 # MVP List
 
-Mealtime, a Yelp Clone, is an application that will allow users to access information about different businesses (mostly restaurants) and choose to write reviews, rate and post images about the business. Businesses can also write responses back to the users to ensure a good back and forth relationship if there were any issues brought up or addressed in a review. Users can look up a business by searching for businesses' names or locations.
+Mealtime, a Yelp clone, will allow users to access information about a business as well as interact with the business by posting reviews, ratings, and images. Users can look up a business by searching for the businesses' names and/or location. A business can also interact with users whom have made reviews on their page.
