@@ -4,3 +4,4 @@ Welcome to the Mealtime wiki!
 
 * [MVP List](https://github.com/lijasontse/Mealtime/wiki/MVP-List)
 * [Mealtime Database Schema](https://github.com/lijasontse/Mealtime/wiki/Schema)
+* [Sample State](https://github.com/lijasontse/Mealtime/wiki/Sample-State)
