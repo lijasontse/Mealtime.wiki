@@ -38,7 +38,7 @@
 | `address`       | string        | not null                       |
 | `city`          | string        | not null                       |
 | `state`         | string        | not null                       | 
-| `zipcode`       | integer       | not null                       |
+| `zip_code`       | integer       | not null                       |
 | `phone_number`  | integer       | not null                       |
 | `url`           | string        |                                |
 | `created_at`    | datetime      | not null                       |
