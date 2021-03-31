@@ -32,7 +32,7 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `owner_id`.     | integer.      | not null, indexed, foreign_key |
+| `owner_id`      | integer       | not null, indexed, foreign_key |
 | `name`          | string        | not null, indexed              |
 | `category`      | string        | not null                       |
 | `address`       | string        | not null                       |
