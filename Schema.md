@@ -29,17 +29,18 @@
 * index on `user_id`, `unique: true`
 * index on `business_id`, `unique: true`
 ### `businesses`
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `name`          | string        | not null, indexed     |
-| `category`      | string        | not null              |
-| `address`       | string        | not null              |
-| `city`          | string        | not null              |
-| `state`         | string        | not null              |
-| `zipcode`       | integer       | not null              |
-| `phone_number`  | integer       | not null              |
-| `url`           | string        |                       |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `owner_id`.     | integer.      | not null, indexed, foreign_key |
+| `name`          | string        | not null, indexed              |
+| `category`      | string        | not null                       |
+| `address`       | string        | not null                       |
+| `city`          | string        | not null                       |
+| `state`         | string        | not null                       | 
+| `zipcode`       | integer       | not null                       |
+| `phone_number`  | integer       | not null                       |
+| `url`           | string        |                                |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 * index on `name`
