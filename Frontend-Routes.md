@@ -1,12 +1,19 @@
 * `/`
   * `Splash` / `Homepage`
+  * `NavBar`
 * `login`
   * `SessionForm`
 * `sign up`
   * `SessionForm`
-* `index`
-  * `BusinessesIndex`
-    * `BusinessesInfoComponents`
-      * `Map/Phone #/Location/Category/`
-    * `BusinessesIndexItem`
+* `/businesses/:id`
+  * `BusinessesComponent`
+    * `business info: category/location/numbers/images`
+    * `ReviewsIndex`
+      * `ReviewsIndexItem`
+* `reviews/new`
+  * `ReviewForm`
+* `reviews/:reviewId`
+  * `Review Show`
+* `reviews/:reviewId/edit`
+  * `ReviewForm`
 
