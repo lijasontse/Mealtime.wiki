@@ -43,6 +43,7 @@
             1: {
               id: 1,
               ownerId: 1,
+              reviewIds: [1] - not foreign key,
               name: "ShanDong Restaurant",
               category: "Chinese",
               address: "328 10th St Ste 101",
