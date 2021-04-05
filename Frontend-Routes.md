@@ -3,6 +3,7 @@
   * `NavBar`
 * `login`
   * `SessionForm`
+  * `Homepage`
 * `sign up`
   * `SessionForm`
 * `/businesses/:id`
