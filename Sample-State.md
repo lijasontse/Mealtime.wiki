@@ -57,6 +57,7 @@
             2: {
               id: 2,
               ownerId: 2,
+              reviewId: [2]
               name: "Ricky Thai Bistro",
               category: "Thai",
               address: "1617 NE 123rd Street",
