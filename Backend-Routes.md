@@ -16,6 +16,6 @@
 * `GET /api/businesses` - show list of businesses (index)
 * `GET /api/businesses/:businessesId` - shows info for one business/when going into this, it'll display all of the business's reviews
 * `POST /api/businesses` - users can create a business
-* `DELETE /api/businesses/:businessesId` - users can delete their own business (making these optional) - revisit after doing entire proj
-* `PATCH /api/businesses/:businessesId` - users can edit their own business (making these optional) - going to do other 3 doing entire proj
+* `DELETE /api/businesses/:businessesId` - users can delete their own business (revisit after doing entire proj)
+* `PATCH /api/businesses/:businessesId` - users can edit their own business
  
