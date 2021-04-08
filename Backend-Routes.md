@@ -13,7 +13,7 @@
 * `PATCH /api/reviews/:reviewId` - edit a review
 * `DELETE /api/reviews/:reviewId` - delete a review
 ### `businesses`
-* `GET /api/businesses` - show list of businesses
+* `GET /api/businesses` - show list of businesses (index)
 * `GET /api/businesses/:businessesId` - shows info for one business/when going into this, it'll display all of the business's reviews
 * `POST /api/businesses` - users can create a business
 * `DELETE /api/businesses/:businessesId` - users can delete their own business
