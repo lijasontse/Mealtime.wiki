@@ -6,7 +6,7 @@
   * `Homepage`
 * `sign up`
   * `SessionForm`
-* `/businesses
+* `businesses`
   * `businesses` - index page
   * `businesses/:businessId - show page
   * `BusinessesComponent`
