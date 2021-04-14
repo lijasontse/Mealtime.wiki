@@ -8,9 +8,9 @@ Mealtime, a Yelp clone, will allow users to access information about a business 
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (leaving reviews & ratings & create business page)
  ### 3. Businesses Page and Features  (04/08/2021 2 days)
-* Logged in users can create their own businesses
+* Business Show Page, showing a business and the information.
 * Users can view a list of reviews/ratings their business has and respond to the reviews
-* Logged in users can edit their business information (address, phone #, reviews, etc.) or delete the business
+* Business Index Page, showing a list of all businesses. 
  ### 4. Reviews / Ratings (04/10/2021, 2 days)
 * The review / rating is displayed for a specific user under a business
 * Reviews / Ratings will be visible to everyone, user does not have to be signed in
